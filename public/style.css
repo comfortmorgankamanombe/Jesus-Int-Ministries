@@ -1590,3 +1590,28 @@ img {
   color: var(--gold);
   width: 20px;
 }
+/* Header spacing: keep the clock clearly apart from the nav links */
+@media (min-width: 769px) {
+  .navbar {
+    gap: 1.5rem;
+  }
+  .header-clock {
+    margin-left: auto;
+    margin-right: 2.5rem;
+    padding: 0.45rem 1rem;
+    flex-shrink: 0;
+    box-shadow: inset 0 0 0 1px rgba(108, 46, 183, 0.12);
+  }
+  .nav-links {
+    gap: 1.75rem;
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .navbar { gap: 1rem; }
+  .header-clock { margin-right: 1rem; padding: 0.4rem 0.8rem; }
+  .clock-tz { display: none; }
+  .nav-links { gap: 1.1rem; }
+  .nav-link { font-size: 0.92rem; }
+}

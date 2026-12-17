@@ -225,15 +225,15 @@ if (chatbotToggler && chatbot) {
     'contact': 'You can reach us at +263 785 585 244 (WhatsApp) or +263 772 401 528',
     'donate': 'Thank you for your interest in supporting the ministry! You can donate via Ecocash (+263 772 401 528 - E. Saupinda) or through our donation form.',
     'sermon': 'You can read our latest sermons and Bible teachings on The Word page.',
-    'founder': 'The founder of JESUS International Ministries is Jesus Christ. Prophet J. Chikambure is the general overseer from 2020 under Prophet T.B. Joshua.',
-    'prophet': 'Our ministry is led by Prophet J. Chikambure, who was spiritually fathered by Prophet T.B. Joshua.',
+    'founder': 'The founder of JESUS International Ministries is Jesus Christ. Prophet James Chikambure is the general overseer from 2020 under Prophet T.B. Joshua.',
+    'prophet': 'Our ministry is led by Prophet James Chikambure, who was spiritually fathered by Prophet T.B. Joshua.',
     'children': 'We have a vibrant children\'s ministry during our Sunday services from 8:00 AM.',
     'healing': 'We believe in God\'s power to heal. Join us Sundays from 8:00 AM for prayer and healing.',
     'deliverance': 'God is setting people free every Sunday during our services from 8:00 AM.'
   };
   
   // Default fallback response
-  const defaultResponse = "I'm sorry, I didn't understand that. You can ask about:<br>- Service times (Sundays from 8:00 AM)<br>- Location (Rusununguko Street, New Marimba)<br>- Prayer requests<br>- Our founder (Jesus Christ with Prophet J. Chikambure as overseer)";
+  const defaultResponse = "I'm sorry, I didn't understand that. You can ask about:<br>- Service times (Sundays from 8:00 AM)<br>- Location (Rusununguko Street, New Marimba)<br>- Prayer requests<br>- Our founder (Jesus Christ with Prophet James Chikambure as overseer)";
   
   // Process user message
   function processUserMessage(message) {

@@ -14,7 +14,7 @@ A modern, responsive website for Jesus International Ministries featuring inform
   - Contact and donation forms
   - Testimony submission
 - **Image Gallery** - Showcase of ministry events
-- **Prophet Section** - Profile of Prophet J. Chikambure
+- **Prophet Section** - Profile of Prophet James Chikambure
 
 ## Technologies Used 🛠️
 
