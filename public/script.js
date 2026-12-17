@@ -223,7 +223,7 @@ if (chatbotToggler && chatbot) {
     'location': 'We are located at Rusununguko Street, New Marimba, Harare. Services every Sunday from 8:00 AM.',
     'address': 'Our physical address is Rusununguko Street, New Marimba. See you Sunday at 8:00 AM!',
     'contact': 'You can reach us at +263 785 585 244 (WhatsApp) or +263 772 401 528',
-    'donate': 'Thank you for your interest in supporting the ministry! You can donate via Ecocash (+263 772 401 528 - E. Saupinda) or through our donation form.',
+    'donate': 'Thank you for your interest in supporting the ministry! You can donate via Ecocash (+263 772 401 528 - E. Chikambure) or through our donation form.',
     'sermon': 'You can read our latest sermons and Bible teachings on The Word page.',
     'founder': 'The founder of JESUS International Ministries is Jesus Christ. Prophet James Chikambure is the general overseer from 2020 under Prophet T.B. Joshua.',
     'prophet': 'Our ministry is led by Prophet James Chikambure, who was spiritually fathered by Prophet T.B. Joshua.',
